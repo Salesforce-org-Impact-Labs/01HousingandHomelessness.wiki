@@ -1,7 +1,7 @@
 The following Wiki page will walk new Service Match users through important steps to setup and customize their Service Match. 
 
 # Setup
-### UI Setup
+## UI Setup
 To use the custom Lightning component, activate myDomain in your Salesforce org.. For more information, see Set Up My Domain.
 
 The ReferralRecommendations page contains the Lightning component. Or you can add the component to a Contact page that you use in other apps.
