@@ -1,4 +1,4 @@
-The following Wiki page will instruct new Service Match users through important steps to setup and customize their Service Match. 
+The following Wiki page will walk new Service Match users through important steps to setup and customize their Service Match. 
 
 # Setup
 ### UI Setup
