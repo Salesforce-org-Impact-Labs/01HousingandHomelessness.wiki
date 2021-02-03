@@ -10,8 +10,18 @@ The ReferralRecommendations page contains the Lightning component. Or you can ad
 2. Drag a flow component to the page and set it to the Client Profile Builder flow, and then use the checkbox to pass in the contactID as the recordId for the flow.
 3. Add the Birthdate field to the Contact Page Layout if you haven’t already.
 
+## Message Setup
+_Message Setup takes around 15 minutes. _
 
+### Configuring an Email Service for the Client Recommendations Inbound Email Handler
+### Create the Email Service
+From Setup, enter Email Services in the Quick Find box. Select Email Services and select 'New Email Service'. 
 
+1. Enter a name in the 'Email Service Name' field. The example uses Client Referral Email Service
+2. In the 'Apex Class' field, type RecommendationsInboundEmailHandler
+3. Check the 'Activate' box
+
+![](https://raw.githubusercontent.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/f2b468ebdbab7af8014edfb96ab8c299f129a42e/docs/images/New_Email_Service.png)
 ### Data Setup
 To import provider and service records, you can use an aggregator account with a supported aggregator or you can create records manually.
 
