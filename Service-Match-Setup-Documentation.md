@@ -1,6 +1,6 @@
-The following Wiki page will walk new Service Match users through important steps to setup and customize their Service Match. 
+The following Wiki page will walk new Service Match users through important steps to configure and customize their Service Match. It will also review data that needs to exist in order to see results in Service Match.
 
-# Setup
+# Configuration
 ## UI Setup
 To use the custom Lightning component, activate myDomain in your Salesforce org.. For more information, see Set Up My Domain.
 
@@ -99,16 +99,16 @@ To execute the initial referral batch job, execute the following code snippet: r
 
 To execute the referral followup batch job, execute the following code snippet: refrec.Batch_SendReferralFollowupReminders batchable = new refrec.Batch_SendReferralFollowupReminders(); Database.executeBatch(batchable);
 
-### Data Setup
+# Data Setup
 To import provider and service records, you can use an aggregator account with a supported aggregator or you can create records manually.
 
 ***
 
 
 ### Custom Metadata
-From Setup, search for Custom Metadata Types in the Quick Find box. Select Manage Records on the Referral Recommendations Setting.
-
-Edit the Organizational Defaults and set your default latitude/longitude , your maximum distance, and email address.
+From Setup, search for Custom Metadata Types in the Quick Find box. 
+1. Select Manage Records on 'Referral Recommendations Setting'.
+2. Edit the Organizational Defaults and set your default latitude/longitude , your maximum distance, and email address.
 
 To use a tool to find coordinates for your default address, see: [Latitude and Longitude Finder on Map Get Coordinates](https://www.latlong.net/).
 
