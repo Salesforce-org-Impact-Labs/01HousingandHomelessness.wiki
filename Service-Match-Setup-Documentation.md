@@ -100,7 +100,7 @@ To execute the initial referral batch job, execute the following code snippet: r
 To execute the referral followup batch job, execute the following code snippet: refrec.Batch_SendReferralFollowupReminders batchable = new refrec.Batch_SendReferralFollowupReminders(); Database.executeBatch(batchable);
 
 # Data Setup
-To import provider and service records, you can use an aggregator account with a supported aggregator or you can create records manually.
+You will need Referral Programs in order to see results in Service Match. To import provider and service records, you can use an aggregator account with a supported aggregator or you can create records manually.
 
 ***
 
@@ -116,15 +116,21 @@ To use a tool to find coordinates for your default address, see: [Latitude and L
 
 
 ### Account
-Create one or more accounts to represent providers
+Create one or more accounts to represent providers.
 
 ***
 
 
 ### Services
-In the refrec__Service__c object, add one or more Services that the Provider provides and fill out all the information. Be sure to populate its location fields (lat/long) with values close to where you sample contact is located
-
-On the related tab, also add its operating hours.
+From the 'Referral Programs'(refrec__Service__c object), add one or more Services that the Provider provides and fill out all the information. 
+1. Select New to create a new Referral Program
+2. Enter the service name in the Name field. If this program is related to a specific provider, you can add that in the Provider field
+3. Select the program type in the Type dropdown
+4. In the 'All Types' area, move over the type to the 'chosen' side. 
+5. Under the 'Location' section, add the Latitude and Longitude for the program. To use a tool to find the coordinates for your program location, see: [Latitude and Longitude Finder on Map Get Coordinates](https://www.latlong.net/).
+6. Under the Housing and Employment sections, check off any areas that are relevant for that particular program.
+7. Select 'Save'
+8. If the program has specific operating hours, you can add those on the Related tab once the program has been created and saved
 
 ***
 
