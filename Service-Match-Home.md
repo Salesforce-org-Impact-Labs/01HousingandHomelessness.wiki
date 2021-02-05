@@ -2,5 +2,7 @@
 # Service Match - About
 [Learn more about Service Match](https://www.salesforce.org/wp-content/uploads/2021/01/impact-labs-service-match-solution-brief-011921.pdf)
 
+
+
 # Service Match - Setup
-* [Setup Information](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Service-Match-Setup-Documentation)
+[Setup Information](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Service-Match-Setup-Documentation)
