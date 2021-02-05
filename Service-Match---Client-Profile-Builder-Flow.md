@@ -1,4 +1,3 @@
-# Client Profile Builder flow
 The Client Profile Builder flow template makes three assumptions.
 1. You capture client information on Contact.
 2. You use the Other Address field to store the physical address.
