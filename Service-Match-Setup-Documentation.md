@@ -2,7 +2,7 @@ The following Wiki page will walk new Service Match users through important step
 
 # Configuration
 ## UI Setup
-To use the custom Lightning component, activate myDomain in your Salesforce org.. For more information, see Set Up My Domain.
+To use the custom Lightning component, activate myDomain in your Salesforce org. For more information, see Set Up My Domain.
 
 The ReferralRecommendations page contains the Lightning component. Or you can add the component to a Contact page that you use in other apps.
 
@@ -13,36 +13,36 @@ The ReferralRecommendations page contains the Lightning component. Or you can ad
 ## Message Setup
 ### Configuring an Email Service for the Client Recommendations Inbound Email Handler
 ### Create the Email Service
-From Setup, enter Email Services in the Quick Find box. Select Email Services and select 'New Email Service'. 
+From Setup, enter Email Services in the Quick Find box. Select Email Services and select **New Email Service**. 
 
-1. Enter a name in the 'Email Service Name' field. The example uses Client Referral Email Service
-2. In the 'Apex Class' field, type RecommendationsInboundEmailHandler
-3. Check the 'Activate' box
-4. Select 'Save and New Email Address'
+1. Enter a name in the Email Service Name field. The example uses Client Referral Email Service.
+2. In the Apex Class field, type RecommendationsInboundEmailHandler.
+3. Check the Activate box.
+4. Select **Save and New Email Address**.
 
 ![](https://raw.githubusercontent.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/f2b468ebdbab7af8014edfb96ab8c299f129a42e/docs/images/New_Email_Service.png)
 
 ### Create a New Email Address
-1. In 'Email Address Name' and 'Email Address' you can enter the name of your choice. 
-2. Check the 'Active' box to activate the email address. 
-3. In the 'Context User' field, select a user that has System Administrator privileges. This user will be the owner of any record created by the inbound email handler.
+1. In Email Address Name and Email Address you can enter the name of your choice. 
+2. Check the Active box to activate the email address. 
+3. In the Context User field, select a user that has System Administrator privileges. This user will be the owner of any record created by the inbound email handler.
 _Note: Create a special context user so that it doesn’t become inactive._
-4. Select 'Save'
+4. Select **Save**.
 
 ![](https://raw.githubusercontent.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/e26879b1ed4e5eac1ea75f8a7470171f25b3c998/docs/images/New_Email_Address.png)
 
-5. In the 'Email Addresses' section, copy the Email Address you just created. It will be a very long email address that begins with the Email Service Name you used. You'll be using this email address in the next section so you will want to paste it somewhere so you can easily access it.
+5. In the Email Addresses section, copy the email address you just created. It will be a very long email address that begins with the Email Service Name you used. You'll be using this email address in the next section so you will want to paste it somewhere so you can easily access it.
 
 ![](https://raw.githubusercontent.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/549b88e7011090585790152d3efcf8c5b7296899/docs/images/Complete_Email_Service.png)
 
 ### Create Your Organization-Wide Email Address
 After you create the Email Address, make it an Organization-Wide Email so that you can use this email address as the Reply-To email in messages to your clients. Match the name to your organization.
 
-1. From Setup, enter Organization-Wide Addresses in the Quick Find box. In the 'Organization-Wide Email Addresses' section, select Add.
+1. From Setup, enter Organization-Wide Addresses in the Quick Find box. In the Organization-Wide Email Addresses section, select **Add**.
 2. Enter a Display Name to appear as the Sender for system-sent emails. This is what will appear when someone receives an email from you so you may want to include something specific to your organization.
-3. In the 'Email Address' field, paste the email address you copied from the last step. 
+3. In the Email Address field, paste the email address you copied from the last step. 
 4. Select the profiles that you want to use this address. Make sure to include the Context User profile.
-4. Select Save
+4. Select **Save**.
 
 ![](https://raw.githubusercontent.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/0afb930a541025b8ed67dec8d827c510a355034c/docs/images/Create_Org_Wide_Email.png)
 
@@ -54,11 +54,11 @@ To activate the Organization-Wide email, first validate the email address.
 When the Email Service handler code receives a request to validate the email address, it creates a Task. This Task is assigned to the Context User that you specified when you created the Email Address.
 
 1. Log in as the Context User and navigate to the Home tab, where you can view the Tasks assigned to this user.
-2. For Lightning users, ensure that the Task List is set to show My Tasks
+2. For Lightning users, ensure that the Task List is set to show My Tasks.
 
 ![](https://raw.githubusercontent.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/b736c43294d4bded9cb69dd4f347da3f04506a09/docs/images/Confirm_Address_Task.png)
 
-3. To open the special Task, click Confirm Organization-Wide Email Address
+3. To open the special Task, click **Confirm Organization-Wide Email Address**.
 
 ![](https://raw.githubusercontent.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/29e4326b8c7a0af7460c32b12c69065b1161b7e6/docs/images/My_Tasks.png)
 
@@ -71,17 +71,17 @@ After you click the link or enter it into a browser, you see a message that the 
 ![](https://raw.githubusercontent.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/48bb79badf73359649ef86a1101fe5bd176e50d2/docs/images/Confirm_Message.png)
 
 ### Configure the Email in the Custom Metadata Type Record
-From Setup, enter Custom Metadata Types in the Quick Find box. Click the 'Manage Records' link for the Referral Recommendations. 
+From Setup, enter Custom Metadata Types in the Quick Find box. Click the Manage Records link for the Referral Recommendations. 
 
 ![](https://raw.githubusercontent.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/282de7c81db1fde98e14fda74481067db3501d7f/docs/images/Custom_Metadata_Type.png)
 
 1. Edit the Organization Default record, then enter the email service’s email address into the Recommendations Email Service Address field. 
-2. Select Save
+2. Select **Save**.
 
 ![](https://raw.githubusercontent.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/282de7c81db1fde98e14fda74481067db3501d7f/docs/images/Referral_Recommendations_Setting.png)
 
 ### Schedule Batch Jobs
-To send referrals and referral followup messages to clients, schedule two batch jobs.
+To send referrals and referral follow up messages to clients, schedule two batch jobs.
 
 * Batch_SendInitialClientReferrals
 * Batch_SendReferralFollowupReminders
@@ -107,7 +107,7 @@ You will need Referral Programs in order to see results in Service Match. To imp
 
 ### Custom Metadata
 From Setup, search for Custom Metadata Types in the Quick Find box. 
-1. Select Manage Records on 'Referral Recommendations Setting'.
+1. Select Manage Records on **Referral Recommendations Setting**.
 2. Edit the Organizational Defaults and set your default latitude/longitude , your maximum distance, and email address.
 
 To use a tool to find coordinates for your default address, see: [Latitude and Longitude Finder on Map Get Coordinates](https://www.latlong.net/).
@@ -122,14 +122,14 @@ Create one or more accounts to represent providers.
 
 
 ### Services
-From the 'Referral Programs'(refrec__Service__c object), add one or more Services that the Provider provides and fill out all the information. 
-1. Select New to create a new Referral Program
-2. Enter the service name in the Name field. If this program is related to a specific provider, you can add that in the Provider field
-3. Select the program type in the Type dropdown
-4. In the 'All Types' area, move over the type to the 'chosen' side. 
-5. Under the 'Location' section, add the Latitude and Longitude for the program. To use a tool to find the coordinates for your program location, see: [Latitude and Longitude Finder on Map Get Coordinates](https://www.latlong.net/).
+From the Referral Programs(refrec__Service__c object) tab, add one or more Services that the Provider provides and fill out all the information. 
+1. Select **New** to create a new Referral Program.
+2. Enter the service name in the Name field. If this program is related to a specific provider, you can add that in the Provider field.
+3. Select the program type in the Type dropdown.
+4. In the All Types area, move over the type or types to the chosen section. 
+5. Under the Location section, add the Latitude and Longitude for the program. To use a tool to find the coordinates for your program location, see: [Latitude and Longitude Finder on Map Get Coordinates](https://www.latlong.net/).
 6. Under the Housing and Employment sections, check off any areas that are relevant for that particular program.
-7. Select 'Save'
+7. Select **Save**
 8. If the program has specific operating hours, you can add those on the Related tab once the program has been created and saved
 
 ***
