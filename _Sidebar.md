@@ -1,5 +1,5 @@
 * [Service Match Home](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Service-Match-Wiki-Home)
   * [Learn more about Service Match](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Service-Match-Wiki-Home)
   * [Service Match Scoring Metrics](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Service-Match---Scoring-Metrics)
-  * [Service Match Client Profile Builder Flow](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Service-Match---Client-Profile-Builder-Flow/_edit)
+  * [Service Match Client Profile Builder Flow](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Service-Match---Client-Profile-Builder-Flow)
 * [Service Match Setup](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Service-Match-Setup-Documentation)
