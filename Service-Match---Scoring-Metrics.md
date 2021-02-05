@@ -1,4 +1,3 @@
-# Scoring Metrics
 All the scoring metrics that affect relevancy scores are in CustomMetadata. For each metric, you can modify the weighting field. Relative to the other weights, it’s a unitless measure. To ignore a weight, set it to 0.
 
 ## Customized metrics
