@@ -125,12 +125,12 @@ Select **save**
 
 **FAQ (WIP):**
 
-Q: Will these updates flow both ways? 
+Q: Will these updates flow both ways?  
 A: No, the suggested setup only pushes changes made in PMM to Service Match
 
-Q: What if I’m already using PMM?
+Q: What if I’m already using PMM?  
 A: This is fine! Go head and install Service Match and then complete the steps listed above to have data from PMM begin to flow into Service Match.
 
 Q: What if I have records in Service Match already?
-A: It is recommended that you take a look at your data prior to implementing to determine the best path forward. If you have been using PMM and Service match separately, there is a risk of you introducing duplicate data into Service Match with the above setup. The setup detailed above requires a mapped field to connect the records between PMM and Service Match. 
+A: It is recommended that you take a look at your data prior to implementing to determine the best path forward. If you have been using PMM and Service match separately, there is a risk of you introducing duplicate data into Service Match with the above setup. The setup detailed above requires a mapped field to connect the records between PMM and Service Match. Once that mapped field is created, any new record created or updated in PMM will try to find a corresponding record in Service Match. If it cannot find a matching ID it will assume that this is a new record and will create a new record in Service Match. 
 
