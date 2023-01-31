@@ -44,13 +44,13 @@ Create a custom field that links records created in PMM to the corresponding rec
 ### Create Criteria for newly created records:
 
 
-*Step 1:* From setup, search for process builder and create a process with a process name of your choice. Choose the “*A record changes*” option from the drop down menu.
+**Step 1:** From setup, search for process builder and create a process with a process name of your choice. Choose the “**A record changes**” option from the drop down menu.
 
 ![2021-11-30_11-02-19](https://user-images.githubusercontent.com/28901633/215879586-e6722e2e-ac23-4a1c-9d69-2ec58371e42b.gif)
 
 Select Save
 
-*Step 2:* 
+**Step 2:** 
 
 Click on + Add Object
 Object: search for object “program” and select it from the list.
@@ -58,9 +58,9 @@ Start the process: when a record is created or edited
 
 ![2021-11-30_11-34-35](https://user-images.githubusercontent.com/28901633/215879744-9a0d4f36-d9cb-47ac-a62a-4bb4d68e072a.gif)
 
-Click on *save*
+Click on **save**
 
-*Step 3:* 
+**Step 3:** 
 Click on + Add Criteria 
 Criteria Name: Enter what you want to name this criteria. For our example we used ‘Create Service Match Referral from PMM’
 Criteria for Executing Actions: Formula evaluates to true
@@ -69,7 +69,7 @@ Select Save
 
 ![2021-11-30_11-37-50](https://user-images.githubusercontent.com/28901633/215879844-e46d8038-ef66-4f27-8c0b-d873fdea3535.gif)
 
-*Step 4:* 
+**Step 4:** 
 
 Under ‘Immediate Actions’ select + Add Action
 Action Type: Create a record
@@ -80,24 +80,24 @@ Criteria for Updating Records:
 No criteria - just update the records!
 Set Field Values: Enter values below:
 
-*Location Latitude* → Type Formula → paste the below formula $CustomMetadata.refrec__RefRecSettings__mdt.refrec__Organization_Default.refrec__Default_Latitude__c 
-*Location Longitude* → Type Formula → paste the below formula $CustomMetadata.refrec__RefRecSettings__mdt.refrec__Organization_Default.refrec__Default_Longitude__c
-*Name* → Type field reference → from lookup search for name and select “Program Name”
-*Program* → Type field reference → from lookup search for name and select “Record ID”
-*Description* → Type field reference → from lookup search for description and select it.
-*All Types* → Multi-Select Picklist → Click in value field and move all types in Available to Selected - this will default all new programs come over with a type that is required for services to show up in Service Match. **Organizations may want to add a manual step to adjust this appropriately when new records are created.
-*Type* → Type field reference → from lookup search for and select Program Issue Area
+**Location Latitude** → Type Formula → paste the below formula $CustomMetadata.refrec__RefRecSettings__mdt.refrec__Organization_Default.refrec__Default_Latitude__c 
+**Location Longitude** → Type Formula → paste the below formula $CustomMetadata.refrec__RefRecSettings__mdt.refrec__Organization_Default.refrec__Default_Longitude__c
+**Name** → Type field reference → from lookup search for name and select “Program Name”
+**Program** → Type field reference → from lookup search for name and select “Record ID”
+**Description** → Type field reference → from lookup search for description and select it.
+**All Types** → Multi-Select Picklist → Click in value field and move all types in Available to Selected - this will default all new programs come over with a type that is required for services to show up in Service Match. **Organizations may want to add a manual step to adjust this appropriately when new records are created.
+**Type** → Type field reference → from lookup search for and select Program Issue Area
  
 ![2021-11-30_11-26-58](https://user-images.githubusercontent.com/28901633/215879974-143dda70-0439-4cf1-b04e-bc9b6c463457.gif)
 
-Select Save
+Select **Save**
 
 
-Create criteria to capture updates:
+**Create criteria to capture updates:**
 
 In order to ensure updates flow between linked records, we need to update the process builder to also look for update criteria.
 
-*Step 1:*
+**Step 1:**
 Click on + Add Criteria 
 Criteria Name: Enter what you want to name this criteria. For our example we used ‘Update Service Match records’
 Criteria for Executing Actions: Formula evaluates to true
@@ -106,7 +106,7 @@ Select Save
 
 ![2021-12-01_15-25-45](https://user-images.githubusercontent.com/28901633/215880289-4b235432-d1cb-4c37-9e15-06ffe977d337.gif)
 
-Step 2:
+**Step 2:**
 Under ‘Immediate Actions’ select + Add Action
 Action Type: Update Records
 Action Name: Unique name for action. for our example we used ‘Update referral program record’
@@ -114,16 +114,16 @@ Record Type: Referral Programs
 
 Set Field Values: Enter values below:
 
-*Name* → Type field reference → from lookup search for name and select “Program Name”
-*Description* → Type field reference → from lookup search for description and select it.
-*Type* → Type field reference → from lookup search for and select Program Issue Area
+**Name** → Type field reference → from lookup search for name and select “Program Name”
+**Description** → Type field reference → from lookup search for description and select it.
+**Type** → Type field reference → from lookup search for and select Program Issue Area
 
 ![2021-12-01_16-11-15](https://user-images.githubusercontent.com/28901633/215880396-94f92264-974f-472b-932d-94b0ac996aab.gif)
 
-Select save
+Select **save**
 
 
-FAQ (WIP):
+**FAQ (WIP):**
 
 Q: Will these updates flow both ways? 
 A: No, the suggested setup only pushes changes made in PMM to Service Match
