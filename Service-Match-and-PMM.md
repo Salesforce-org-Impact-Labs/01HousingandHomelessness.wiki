@@ -38,7 +38,7 @@ Create a custom field that links records created in PMM to the corresponding rec
 
 ![2021-12-09_10-41-52](https://user-images.githubusercontent.com/28901633/215879427-e98e268a-f022-4333-8808-a1b0dccc9e95.gif)
 
-6. Select Next through the next two screens and Save.
+6. Select Next through the next two screens and **Save**.
 
 
 ### Create Criteria for newly created records:
@@ -48,7 +48,7 @@ Create a custom field that links records created in PMM to the corresponding rec
 
 ![2021-11-30_11-02-19](https://user-images.githubusercontent.com/28901633/215879586-e6722e2e-ac23-4a1c-9d69-2ec58371e42b.gif)
 
-Select Save
+Select **Save**
 
 **Step 2:** 
 
@@ -65,7 +65,7 @@ Click on + Add Criteria
 Criteria Name: Enter what you want to name this criteria. For our example we used ‘Create Service Match Referral from PMM’
 Criteria for Executing Actions: Formula evaluates to true
 Build Formula: ISNEW() - this will capture all new records 
-Select Save
+Select **Save**
 
 ![2021-11-30_11-37-50](https://user-images.githubusercontent.com/28901633/215879844-e46d8038-ef66-4f27-8c0b-d873fdea3535.gif)
 
@@ -80,13 +80,13 @@ Criteria for Updating Records:
 No criteria - just update the records!
 Set Field Values: Enter values below:
 
-**Location Latitude** → Type Formula → paste the below formula $CustomMetadata.refrec__RefRecSettings__mdt.refrec__Organization_Default.refrec__Default_Latitude__c 
-**Location Longitude** → Type Formula → paste the below formula $CustomMetadata.refrec__RefRecSettings__mdt.refrec__Organization_Default.refrec__Default_Longitude__c
-**Name** → Type field reference → from lookup search for name and select “Program Name”
-**Program** → Type field reference → from lookup search for name and select “Record ID”
-**Description** → Type field reference → from lookup search for description and select it.
-**All Types** → Multi-Select Picklist → Click in value field and move all types in Available to Selected - this will default all new programs come over with a type that is required for services to show up in Service Match. **Organizations may want to add a manual step to adjust this appropriately when new records are created.
-**Type** → Type field reference → from lookup search for and select Program Issue Area
+* **Location Latitude** → Type Formula → paste the below formula $CustomMetadata.refrec__RefRecSettings__mdt.refrec__Organization_Default.refrec__Default_Latitude__c   
+* **Location Longitude** → Type Formula → paste the below formula $CustomMetadata.refrec__RefRecSettings__mdt.refrec__Organization_Default.refrec__Default_Longitude__c 
+* **Name** → Type field reference → from lookup search for name and select “Program Name”
+* **Program** → Type field reference → from lookup search for name and select “Record ID”
+* **Description** → Type field reference → from lookup search for description and select it.
+* **All Types** → Multi-Select Picklist → Click in value field and move all types in Available to Selected - this will default all new programs come over with a type that is required for services to show up in Service Match.**Organizations may want to add a manual step to adjust this appropriately when new records are created.
+* **Type** → Type field reference → from lookup search for and select Program Issue Area
  
 ![2021-11-30_11-26-58](https://user-images.githubusercontent.com/28901633/215879974-143dda70-0439-4cf1-b04e-bc9b6c463457.gif)
 
