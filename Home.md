@@ -11,3 +11,5 @@
 [Setup Information](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Service-Match-Setup-Documentation)
 
 [Customize Email and SMS Templates](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Customize-Email-and-SMS-Templates)
+
+# [Troubleshooting](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Troubleshooting)
