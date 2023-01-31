@@ -14,3 +14,5 @@
 
 # Troubleshooting 
 [Troubleshooting](https://github.com/Salesforce-org-Impact-Labs/01HousingandHomelessness/wiki/Troubleshooting)
+
+# Extending to other products
